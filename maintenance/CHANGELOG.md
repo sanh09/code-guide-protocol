@@ -2,6 +2,12 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-01
+- 확인 범위: Claude Code 2.1.331 → 2.1.333(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-11-25 ~ 2026-11-30.
+- ai-chat-guide facts.md 프로젝트 절: Team·Enterprise의 새 버전 프로젝트(공개 베타) 추가. 조직 소유자가 조직 설정 > 프로젝트에서 켜고, Team은 2026-12-09부터 기본으로 켜지기 시작(Keep disabled로 꺼 둘 수 있음), Enterprise는 소유자가 켜기 전까지 꺼짐. appguide-tutor 0.4.4.
+- Claude Code 쪽은 바꾼 것 없음. 공식 문서에 아직 반영되지 않았거나 서로 맞지 않아 보류(확인 필요): MCP 서버가 제공하는 스킬(`server:skill`, 베타, 2.1.332), `PreSkillShellCommand` 훅 이벤트(2.1.332, hooks.md에 없음), `/code-review`의 REVIEW.md 지원(2.1.333, code-review-local.md는 아직 'REVIEW.md를 읽지 않는다'고 씀).
+- 저장소: app-guide-plugin, code-guide-protocol(기록만).
+
 ## 2026-11-26 (디렉터리 정책 거절 수정)
 - 디렉터리가 codeguide-basics 0.5.2, codeguide-advanced 0.4.4를 거절함. 사유 1: 'Files outside the allowed list'. Verified가 아닌 조직은 Markdown·텍스트·JSON·YAML·이미지 파일만 낼 수 있는데, `LICENSE-CC-BY-4.0`은 확장자가 `.0`으로 읽힘. 저장소 3곳 맨 위와 플러그인 폴더 4곳에서 `LICENSE-CC-BY-4.0` → `LICENSE-CC-BY-4.0.txt`, `NOTICE` → `NOTICE.txt`로 이름을 바꾸고 README·SKILL.md·MAINTENANCE.md·`scripts/build-dist.sh`의 참조를 고침. 라이선스 내용은 그대로.
 - 사유 2(고급만): 'Uses a credential from the user's machine'(`MCP_FORWARDS_CREDENTIAL_ENV`). 검사가 MCP 범위 설명의 사용자 설정 파일 경로(홈 폴더의 `.claude.json`)를 자격 증명 파일을 읽는 것으로 판단함. cc-advanced·cc-advanced-app의 facts.md·curriculum.md에서 경로를 '홈 폴더의 Claude Code 사용자 설정 파일'로 풀어 쓰고, 예시 키를 `YOUR_API_KEY`로 통일.
