@@ -2,6 +2,13 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-02
+- 확인 범위: Claude Code 2.1.333 → 2.1.334(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-11-30 ~ 2026-12-01.
+- cc-intermediate·cc-intermediate-app facts.md: 자동 압축은 자동 압축 창(auto-compact window)에 가까워질 때 일어나고 `/autocompact <토큰 수>`·`/config`의 Auto-compact window 줄로 바꿀 수 있다는 내용으로 고침(근거: code.claude.com/docs/en/context-window). codeguide-intermediate 0.4.4.
+- ai-chat-guide facts.md·curriculum.md 음성 모드: Claude for Apple Watch 추가(watchOS 26 이상, 짝지은 iPhone, Enterprise는 기본 꺼짐). appguide-tutor 0.4.5.
+- 확인 필요(보류): `/code-review`의 REVIEW.md 지원(2.1.333~334 changelog는 지원한다고 하나 code-review-local 문서는 아직 '읽지 않는다'고 씀), MCP 서버 제공 스킬(2.1.332), `PreSkillShellCommand` 훅(2.1.332). 앱의 월간 회고(Reflect) 시간 추정은 스킬이 다루지 않아 건너뜀.
+- 저장소: code-guide-protocol, guide-protocol, app-guide-plugin.
+
 ## 2026-12-01
 - 확인 범위: Claude Code 2.1.331 → 2.1.333(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-11-25 ~ 2026-11-30.
 - ai-chat-guide facts.md 프로젝트 절: Team·Enterprise의 새 버전 프로젝트(공개 베타) 추가. 조직 소유자가 조직 설정 > 프로젝트에서 켜고, Team은 2026-12-09부터 기본으로 켜지기 시작(Keep disabled로 꺼 둘 수 있음), Enterprise는 소유자가 켜기 전까지 꺼짐. appguide-tutor 0.4.4.

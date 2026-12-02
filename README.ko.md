@@ -129,6 +129,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## 업데이트 내역
 
+### 2026-12-02: 중급 과정의 자동 압축 설명 (`codeguide-intermediate` 0.4.4)
+- 자동 압축은 '자동 압축 창(auto-compact window)'에 가까워질 때 일어나고, `/autocompact`(또는 `/config`의 Auto-compact window 줄)로 그 크기를 바꿀 수 있다는 내용을 반영했습니다(Claude Code 2.1.334 기준).
+
 ### 2026-11-26: 라이선스 파일 이름과 디렉터리용 표현 수정
 - 각 플러그인 폴더의 라이선스 파일 이름이 `LICENSE-CC-BY-4.0.txt`, `NOTICE.txt`로 바뀌었습니다(전에는 `LICENSE-CC-BY-4.0`, `NOTICE`). Anthropic 디렉터리는 Verified가 아닌 게시자에게서 Markdown·텍스트·JSON·YAML·이미지 파일만 받기 때문에 `.txt`를 붙였습니다. 라이선스 내용은 같습니다.
 - 고급 과정: MCP 범위 레슨에서 사용자 설정 파일의 경로를 그대로 적지 않고, 예시 키는 `YOUR_API_KEY`로 적습니다. 디렉터리 검사가 그 경로를 자격 증명 파일로 읽었기 때문입니다. 가르치는 내용은 바뀌지 않습니다.
