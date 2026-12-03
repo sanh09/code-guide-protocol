@@ -128,6 +128,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## Release notes
 
+### 2026-12-03: Adding claude.ai connectors from the terminal in the Advanced course (`codeguide-advanced` 0.4.6)
+- The MCP lesson now covers `claude mcp add --web <name> <url>`, which adds a remote MCP server to your claude.ai account as a connector instead of to your Claude Code configuration (as of Claude Code 2.1.335).
+
 ### 2026-12-02: Auto-compaction in the Intermediate course (`codeguide-intermediate` 0.4.4)
 - The tutor now explains that auto-compaction runs as the context nears the auto-compact window, and that `/autocompact` (or the Auto-compact window row in `/config`) changes that size (as of Claude Code 2.1.334).
 
