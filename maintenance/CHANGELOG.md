@@ -2,6 +2,11 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-03 (디렉터리 정책 거절 수정)
+- 디렉터리가 codeguide-advanced 0.4.5를 'Files outside the allowed list'(Claude Code가 설정·명령·에이전트로 읽을 수 있는 파일)로 거절함. 포털의 새 제출 화면에서 검증만 돌려 보니 대상은 `skills/cc-advanced/references/facts.md`. 줄을 잘라 가며 검증한 결과 특정 표현 하나가 아니라 파일 전체(설정 형식이 한 파일에 많이 모임)로 판정됨: 1~70줄은 통과, 71줄부터 거절.
+- `facts.md`를 둘로 나눔: `facts.md`(확장 기능 선택·MCP·서브에이전트·훅·스킬), `facts-plugins.md`(플러그인과 마켓플레이스·자동화·병렬 작업과 리뷰). `.mcp.json`·훅 형식 예시는 인라인 코드에서 코드 블록으로 옮김. SKILL.md·curriculum.md·README의 참조, MAINTENANCE.md의 사실 파일 안내 수정. 내용은 그대로. 나눈 상태로 포털 검증 통과 확인. codeguide-advanced 0.4.7.
+- 저장소: code-guide-protocol.
+
 ## 2026-12-03
 - 확인 범위: Claude Code 2.1.334 → 2.1.335(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-12-01 이후(새 항목 없음).
 - cc-advanced·cc-advanced-app facts.md·curriculum.md MCP: `claude mcp add --web <name> <url>`로 원격 서버를 claude.ai 계정의 커넥터로 추가하는 방법 추가(claude.ai 로그인, Pro·Max·Ultra v2.1.330+, Team·Enterprise v2.1.332+, 삭제는 claude.ai에서). 근거: code.claude.com/docs/en/mcp (Add a connector from your terminal). codeguide-advanced 0.4.6.

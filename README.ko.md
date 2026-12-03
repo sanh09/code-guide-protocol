@@ -129,6 +129,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## 업데이트 내역
 
+### 2026-12-03: 고급 과정 사실 정리 파일 나누기 (`codeguide-advanced` 0.4.7)
+- Anthropic 디렉터리 정책 검사가 `facts.md` 한 파일을 Claude Code 설정 파일로 판단해 거절했습니다. 사실 정리를 `facts.md`(확장 기능 선택·MCP·서브에이전트·훅·스킬)와 `facts-plugins.md`(플러그인·마켓플레이스·자동화·병렬 작업)로 나눴습니다. 가르치는 내용은 바뀌지 않습니다.
+
 ### 2026-12-03: 고급 과정에 터미널에서 claude.ai 커넥터 추가하기 (`codeguide-advanced` 0.4.6)
 - MCP 레슨에 `claude mcp add --web <이름> <주소>`를 넣었습니다. 원격 MCP 서버를 Claude Code 설정이 아니라 claude.ai 계정의 커넥터로 추가하는 명령입니다(Claude Code 2.1.335 기준).
 

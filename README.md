@@ -128,6 +128,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## Release notes
 
+### 2026-12-03: Advanced course facts split into two files (`codeguide-advanced` 0.4.7)
+- The Anthropic directory policy check read the single `facts.md` as a file Claude Code could load as settings and refused the version. The facts are now in `facts.md` (choosing extensions, MCP, subagents, hooks, skills) and `facts-plugins.md` (plugins and marketplaces, automation, parallel work). What the course teaches is unchanged.
+
 ### 2026-12-03: Adding claude.ai connectors from the terminal in the Advanced course (`codeguide-advanced` 0.4.6)
 - The MCP lesson now covers `claude mcp add --web <name> <url>`, which adds a remote MCP server to your claude.ai account as a connector instead of to your Claude Code configuration (as of Claude Code 2.1.335).
 
