@@ -129,6 +129,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## 업데이트 내역
 
+### 2026-12-03: 고급 과정에 터미널에서 claude.ai 커넥터 추가하기 (`codeguide-advanced` 0.4.6)
+- MCP 레슨에 `claude mcp add --web <이름> <주소>`를 넣었습니다. 원격 MCP 서버를 Claude Code 설정이 아니라 claude.ai 계정의 커넥터로 추가하는 명령입니다(Claude Code 2.1.335 기준).
+
 ### 2026-12-02: 중급 과정의 자동 압축 설명 (`codeguide-intermediate` 0.4.4)
 - 자동 압축은 '자동 압축 창(auto-compact window)'에 가까워질 때 일어나고, `/autocompact`(또는 `/config`의 Auto-compact window 줄)로 그 크기를 바꿀 수 있다는 내용을 반영했습니다(Claude Code 2.1.334 기준).
 

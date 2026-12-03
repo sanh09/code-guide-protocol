@@ -2,6 +2,12 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-03
+- 확인 범위: Claude Code 2.1.334 → 2.1.335(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-12-01 이후(새 항목 없음).
+- cc-advanced·cc-advanced-app facts.md·curriculum.md MCP: `claude mcp add --web <name> <url>`로 원격 서버를 claude.ai 계정의 커넥터로 추가하는 방법 추가(claude.ai 로그인, Pro·Max·Ultra v2.1.330+, Team·Enterprise v2.1.332+, 삭제는 claude.ai에서). 근거: code.claude.com/docs/en/mcp (Add a connector from your terminal). codeguide-advanced 0.4.6.
+- 확인 필요(보류): `Interrupt` 훅 이벤트(2.1.335, hooks.md 이벤트 목록에 아직 없음), `/mcp enable`·`/mcp disable`을 이름 없이 쓰면 MCP 화면이 열리는 변경(mcp.md에 아직 없음, 스킬이 다루지 않음). 지난번 보류 항목 중 `/code-review` REVIEW.md, MCP 서버 제공 스킬은 그대로 보류. `PreSkillShellCommand` 훅은 이제 hooks.md 목록에 있으나 facts.md는 주요 이벤트만 '등'으로 소개하므로 건너뜀.
+- 저장소: code-guide-protocol, guide-protocol.
+
 ## 2026-12-02
 - 확인 범위: Claude Code 2.1.333 → 2.1.334(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-11-30 ~ 2026-12-01.
 - cc-intermediate·cc-intermediate-app facts.md: 자동 압축은 자동 압축 창(auto-compact window)에 가까워질 때 일어나고 `/autocompact <토큰 수>`·`/config`의 Auto-compact window 줄로 바꿀 수 있다는 내용으로 고침(근거: code.claude.com/docs/en/context-window). codeguide-intermediate 0.4.4.
