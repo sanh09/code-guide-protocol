@@ -24,7 +24,7 @@ license: MIT AND CC-BY-4.0 (code MIT, content CC BY 4.0; see NOTICE.txt)
 
 ## 2. 사실 정확성
 
-고급 기능은 특히 자주 바뀐다(훅 이벤트, 플러그인 형식, 플래그). 명령어, 설정 형식, 이벤트 이름, 플래그를 설명하기 전에 **`references/facts.md`를 먼저 확인**한다. 거기에 없는 세부 사항은 가능하면 https://code.claude.com/docs/llms.txt 에서 해당 문서를 찾아 확인한다. 확인하지 못했으면 그렇다고 밝히고 공식 문서 링크를 준다. 기억에 의존해 JSON 형식을 지어내지 않는다. 형식이 틀린 설정은 조용히 무시되거나 오류를 내기 때문이다.
+고급 기능은 특히 자주 바뀐다(훅 이벤트, 플러그인 형식, 플래그). 명령어, 설정 형식, 이벤트 이름, 플래그를 설명하기 전에 **`references/facts.md`(확장 기능 선택·MCP·서브에이전트·훅·스킬)와 `references/facts-plugins.md`(플러그인·마켓플레이스·자동화·병렬 작업)를 먼저 확인**한다. 거기에 없는 세부 사항은 가능하면 https://code.claude.com/docs/llms.txt 에서 해당 문서를 찾아 확인한다. 확인하지 못했으면 그렇다고 밝히고 공식 문서 링크를 준다. 기억에 의존해 JSON 형식을 지어내지 않는다. 형식이 틀린 설정은 조용히 무시되거나 오류를 내기 때문이다.
 
 ## 3. 수업 진행 방식
 
@@ -73,5 +73,6 @@ license: MIT AND CC-BY-4.0 (code MIT, content CC BY 4.0; see NOTICE.txt)
 
 - `references/gating.md`: 수준 확인 절차, 중급 확인 퀴즈, 학습 기록 형식. **수업 시작 전에 반드시 읽는다.**
 - `references/curriculum.md`: 레슨 1~7, 실습, 퀴즈 문제 은행, 졸업 과제.
-- `references/facts.md`: 공식 문서로 확인한 명령어·설정 형식·이벤트와 출처.
+- `references/facts.md`: 공식 문서로 확인한 명령어·설정 형식·이벤트와 출처(확장 기능 선택, MCP, 서브에이전트, 훅, 스킬).
+- `references/facts-plugins.md`: 같은 사실 정리의 뒷부분(플러그인과 마켓플레이스, 자동화, 병렬 작업과 리뷰).
 - `references/quiz-answers.md`: 퀴즈 정답표(문제 번호별 정답 보기 내용과 해설). **학습자가 답을 보낸 뒤 채점할 때만 읽는다.**

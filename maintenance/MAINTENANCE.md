@@ -11,6 +11,7 @@
 | sanh09/app-guide-plugin | `ai-chat-guide` (플러그인 이름 `appguide-tutor`, 이 저장소에서만 관리) | `plugins/ai-chat-guide/skills/ai-chat-guide/references/facts.md` |
 
 짝을 이루는 파일은 같은 사실을 담아야 한다.
+- `cc-advanced`의 사실 파일은 둘로 나뉘어 있다: `facts.md`(확장 기능 선택·MCP·서브에이전트·훅·스킬)와 `facts-plugins.md`(플러그인과 마켓플레이스·자동화·병렬 작업과 리뷰). 디렉터리 정책 검사가 한 파일에 설정 형식이 많이 모이면 Claude Code가 설정으로 읽을 수 있는 파일로 보고 거절하기 때문이다(2026-12-03). 짝인 `cc-advanced-app`(guide-protocol)은 `facts.md` 한 파일로 두며, 두 파일을 합친 내용과 같아야 한다. 고친 뒤에는 디렉터리 포털의 새 제출 화면에서 브랜치를 지정해 검증만 돌려 볼 수 있다(제출하지 않으면 아무것도 제출되지 않는다).
 - `cc-X`(code-guide-protocol) ↔ `cc-X-app`(guide-protocol)의 `facts.md`와 `curriculum.md`. 단, 앱 버전 curriculum에서는 학습 기록 파일(`cc-tutor-progress.md`) 관련 문장을 뺐다. 그 차이는 유지한다.
 - `ai-chat-guide`는 app-guide-plugin에만 있다. 짝이 되는 파일이 없다.
 

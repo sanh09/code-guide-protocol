@@ -26,7 +26,7 @@ Start a conversation and say what you want to learn, for example:
 - "I want to set up hooks"
 - "How do I build and publish a plugin?"
 
-Menu paths, commands, and settings are checked against the official documentation and kept in `skills/cc-advanced/references/facts.md`. Quiz answers are kept in a separate file and read only when grading, so they are not shown before you answer.
+Menu paths, commands, and settings are checked against the official documentation and kept in `skills/cc-advanced/references/facts.md` and `facts-plugins.md`. Quiz answers are kept in a separate file and read only when grading, so they are not shown before you answer.
 
 ## Install
 
