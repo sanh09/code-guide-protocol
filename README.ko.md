@@ -129,6 +129,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## 업데이트 내역
 
+### 2026-12-09: 고급 과정에 git 저장소에서 바로 플러그인 설치하기 (`codeguide-advanced` 0.4.8)
+- 플러그인 사실 정리에 git 주소(GitHub `owner/repo`, `https://` 클론 주소, `git@` 주소)로 `/plugin install`하는 방법을 넣었습니다. 마켓플레이스를 먼저 추가하지 않고 플러그인을 설치합니다(Claude Code 2.1.337 기준). 확인 단계 없이 설치되므로 먼저 플러그인 소스를 읽어 보라고 안내합니다.
+
 ### 2026-12-03: 고급 과정 사실 정리 파일 나누기 (`codeguide-advanced` 0.4.7)
 - Anthropic 디렉터리 정책 검사가 `facts.md` 한 파일을 Claude Code 설정 파일로 판단해 거절했습니다. 사실 정리를 `facts.md`(확장 기능 선택·MCP·서브에이전트·훅·스킬)와 `facts-plugins.md`(플러그인·마켓플레이스·자동화·병렬 작업)로 나눴습니다. 가르치는 내용은 바뀌지 않습니다.
 

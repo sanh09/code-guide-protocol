@@ -128,6 +128,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## Release notes
 
+### 2026-12-09: Installing a plugin straight from a git repository in the Advanced course (`codeguide-advanced` 0.4.8)
+- The plugins lesson facts now cover `/plugin install` with a git address (GitHub `owner/repo`, an `https://` clone URL or a `git@` address), which installs a plugin without adding its marketplace first (as of Claude Code 2.1.337). It skips the confirmation step, so the tutor reminds you to read the plugin's source first.
+
 ### 2026-12-03: Advanced course facts split into two files (`codeguide-advanced` 0.4.7)
 - The Anthropic directory policy check read the single `facts.md` as a file Claude Code could load as settings and refused the version. The facts are now in `facts.md` (choosing extensions, MCP, subagents, hooks, skills) and `facts-plugins.md` (plugins and marketplaces, automation, parallel work). What the course teaches is unchanged.
 
