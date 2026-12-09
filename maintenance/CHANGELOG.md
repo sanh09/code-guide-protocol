@@ -2,6 +2,13 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-09
+- 확인 범위: Claude Code 2.1.335 → 2.1.340(anthropics/claude-code CHANGELOG.md, 2.1.336·2.1.337·2.1.339·2.1.340), Claude 앱 릴리스 노트 2026-12-02 ~ 2026-12-08(support.claude.com 릴리스 노트가 claude.com/changelog로 넘어감).
+- cc-advanced facts-plugins.md·cc-advanced-app facts.md 플러그인: git 주소(GitHub `owner/repo`, `https://` 클론 주소, `git@` 주소)로 `/plugin install`해 마켓플레이스 추가 없이 바로 설치하는 방법 추가(v2.1.337+, 확인 단계 없음, 플러그인이 하나면 사용자 범위 설치 후 `/reload-plugins`). 근거: code.claude.com/docs/en/discover-plugins (Install from a git address). codeguide-advanced 0.4.8.
+- 앱 쪽 새 항목(Claude Tag GA, Enterprise 플러그인 페이지, 모바일 앱 접근 제어, Claude Science, 민감도 레이블 차단 등)은 관리자·조직 기능이거나 스킬이 다루지 않아 건너뜀.
+- 확인 필요(보류): accept edits 모드에서 `mv`를 매번 묻는 변경(2.1.340, permission-modes 문서는 아직 `mv`를 자동 허용 목록에 둠), 세션 안 `/plugin install <name>@<marketplace>`가 상세 화면 없이 바로 사용자 범위에 설치되는 변경과 설치한 플러그인을 열린 세션이 스스로 불러오는 변경(2.1.339, discover-plugins 문서는 아직 상세 화면과 범위 선택을 설명함). 지난번 보류 항목(`Interrupt` 훅, `/code-review` REVIEW.md, MCP 서버 제공 스킬)은 그대로 보류.
+- 저장소: code-guide-protocol, guide-protocol.
+
 ## 2026-12-03 (디렉터리 정책 거절 수정)
 - 디렉터리가 codeguide-advanced 0.4.5를 'Files outside the allowed list'(Claude Code가 설정·명령·에이전트로 읽을 수 있는 파일)로 거절함. 포털의 새 제출 화면에서 검증만 돌려 보니 대상은 `skills/cc-advanced/references/facts.md`. 줄을 잘라 가며 검증한 결과 특정 표현 하나가 아니라 파일 전체(설정 형식이 한 파일에 많이 모임)로 판정됨: 1~70줄은 통과, 71줄부터 거절.
 - `facts.md`를 둘로 나눔: `facts.md`(확장 기능 선택·MCP·서브에이전트·훅·스킬), `facts-plugins.md`(플러그인과 마켓플레이스·자동화·병렬 작업과 리뷰). `.mcp.json`·훅 형식 예시는 인라인 코드에서 코드 블록으로 옮김. SKILL.md·curriculum.md·README의 참조, MAINTENANCE.md의 사실 파일 안내 수정. 내용은 그대로. 나눈 상태로 포털 검증 통과 확인. codeguide-advanced 0.4.7.
