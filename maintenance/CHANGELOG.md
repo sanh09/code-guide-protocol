@@ -2,6 +2,13 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-10
+- 확인 범위: Claude Code 2.1.340 → 2.1.341(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-12-08 ~ 2026-12-09(claude.com/changelog).
+- ai-chat-guide facts.md·curriculum.md 아티팩트: 탐색(Explore, 베타, 웹·데스크톱) 추가(사이드바·claude.ai/explore, "Make your own"으로 내 사본 만들기, 조직 탭과 Explore 공유는 Team·Enterprise, Team 기본 켜짐·Enterprise 기본 꺼짐, 모바일 없음). 근거: support.claude.com/en/articles/18944521, support.claude.com/en/articles/18944548. appguide-tutor 0.4.6.
+- Claude Code 2.1.341은 버그 수정·개선과 스킬이 다루지 않는 변경(`customHeadersHelper`, 샌드박스 자격 증명 기본값, 셀프 호스팅 러너, 대화 상자 단축키 안내 소문자 등)이라 건너뜀. 앱의 나머지 새 항목(IP Allowlist API, CMEK, Microsoft 365 쓰기 도구 기본 켜짐, Security Center, 비동기 도구)은 관리자·개발자 기능이라 건너뜀.
+- 확인 필요(보류): 지난번 보류 항목(accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md, MCP 서버 제공 스킬)은 그대로 보류.
+- 저장소: app-guide-plugin, code-guide-protocol(기록만).
+
 ## 2026-12-09
 - 확인 범위: Claude Code 2.1.335 → 2.1.340(anthropics/claude-code CHANGELOG.md, 2.1.336·2.1.337·2.1.339·2.1.340), Claude 앱 릴리스 노트 2026-12-02 ~ 2026-12-08(support.claude.com 릴리스 노트가 claude.com/changelog로 넘어감).
 - cc-advanced facts-plugins.md·cc-advanced-app facts.md 플러그인: git 주소(GitHub `owner/repo`, `https://` 클론 주소, `git@` 주소)로 `/plugin install`해 마켓플레이스 추가 없이 바로 설치하는 방법 추가(v2.1.337+, 확인 단계 없음, 플러그인이 하나면 사용자 범위 설치 후 `/reload-plugins`). 근거: code.claude.com/docs/en/discover-plugins (Install from a git address). codeguide-advanced 0.4.8.
