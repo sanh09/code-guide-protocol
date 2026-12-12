@@ -2,6 +2,14 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-12
+- 확인 범위: Claude Code 2.1.341 → 2.1.346(anthropics/claude-code CHANGELOG.md, 2.1.345·2.1.346), Claude 앱 릴리스 노트 2026-12-10 ~ 2026-12-11(claude.com/changelog).
+- ai-chat-guide facts.md 아티팩트: 공유 방법 추가(처음엔 비공개, 링크 공유는 모든 요금제·Free는 문서·발표 자료·표만, 이메일 초대 베타는 Pro 이상, Pro·Max·Ultra 초대는 다른 이메일의 기존 계정으로 수락 가능, Team·Enterprise는 초대받은 주소로 로그인, 모바일 앱에서 공유 설정 변경 불가). 근거: support.claude.com/en/articles/9547008, claude.com/changelog/accept-artifact-invites-existing-account. appguide-tutor 0.4.7.
+- Claude Code 2.1.345·2.1.346은 스킬 내용과 어긋나는 변경이 없어 건너뜀(`/release-notes`→`/changelog`, `claude auth login`, 전체 화면 Shift-클릭 선택, `/workflows` 재개, 훅 입력의 `model`·`context_window`, auto 모드·샌드박스 변경, `claude mcp get` 비밀 값 가림, 셀프 호스팅 러너 등은 스킬이 다루지 않거나 기존 설명과 충돌하지 않음). plan 모드에서 Claude가 Explore·Plan 에이전트 사용을 스스로 정하는 변경도 기존 설명과 충돌하지 않음.
+- 앱의 나머지 새 항목(Cowork Dispatch 종료, 상태 페이지 가동률 기준, Claude Duet 정식 출시, 프로젝트 태그 Admin API)은 스킬이 다루지 않거나 관리자 기능이라 건너뜀.
+- 확인 필요(보류): 지난번 보류 항목(accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md, MCP 서버 제공 스킬)은 그대로 보류.
+- 저장소: app-guide-plugin, code-guide-protocol(기록만).
+
 ## 2026-12-10
 - 확인 범위: Claude Code 2.1.340 → 2.1.341(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-12-08 ~ 2026-12-09(claude.com/changelog).
 - ai-chat-guide facts.md·curriculum.md 아티팩트: 탐색(Explore, 베타, 웹·데스크톱) 추가(사이드바·claude.ai/explore, "Make your own"으로 내 사본 만들기, 조직 탭과 Explore 공유는 Team·Enterprise, Team 기본 켜짐·Enterprise 기본 꺼짐, 모바일 없음). 근거: support.claude.com/en/articles/18944521, support.claude.com/en/articles/18944548. appguide-tutor 0.4.6.
