@@ -1,7 +1,7 @@
 {
-  "last_checked": "2026-12-10",
-  "claude_code_version": "2.1.341",
-  "claude_app_release_notes_through": "2026-12-09",
+  "last_checked": "2026-12-12",
+  "claude_code_version": "2.1.346",
+  "claude_app_release_notes_through": "2026-12-11",
   "repos": {
     "sanh09/code-guide-protocol": "cc-basics, cc-intermediate, cc-advanced",
     "sanh09/guide-protocol": "cc-basics-app, cc-intermediate-app, cc-advanced-app",
