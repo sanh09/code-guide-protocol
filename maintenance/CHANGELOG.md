@@ -2,6 +2,14 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-15
+- 확인 범위: Claude Code 2.1.346 → 2.1.347(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-12-12 ~ 2026-12-14(claude.com/changelog).
+- ai-chat-guide facts.md 프로젝트: 새 버전 프로젝트(베타, Pro·Max·Ultra 단계적 배포)에서 채팅 메뉴 → "Move to project"로 내 채팅을 프로젝트로 옮기는 방법 추가(옮긴 뒤 되돌리기·다른 프로젝트로 다시 옮기기 불가). 근거: claude.com/changelog/move-chats-into-projects, code.claude.com/docs/en/claude-projects. appguide-tutor 0.4.8.
+- Claude Code 2.1.347은 스킬 내용과 어긋나는 변경이 없어 건너뜀(`/eval-builder`, auto 모드 허용 안내, `rm` 홈 폴더 차단, `/desktop`, `CLAUDE_CONFIG_DIR` 변경, `xargs` 아래 Bash 허용 규칙, `/remote-control <메시지>`, `/code-review` 범위·레이블 변경, 셀프 호스팅 러너·VS Code·웹 변경 등은 스킬이 다루지 않거나 기존 설명과 충돌하지 않음). plan 모드가 불분명할 때 더 자주 묻는 변경도 충돌하지 않음.
+- 앱의 나머지 새 항목(조직 설정 Home, Plugins API GA, 모바일 홈 화면 위젯 베타, Enterprise 모델 라우터 Auto 베타, VS Code 터미널 읽기)은 관리자·개발자 기능이거나 스킬이 다루지 않아 건너뜀.
+- 확인 필요(보류): 스킬 인자 `$N`이 한 자리 숫자만 받고 10번째부터는 `$ARGUMENTS[10]`을 쓰며 `ID$1`처럼 대문자 뒤의 `$N`은 그대로 남는 변경(2.1.347, skills 문서는 아직 이 내용이 없음; cc-intermediate·cc-advanced의 `$N` 설명과 관련). 지난번 보류 항목(accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md, MCP 서버 제공 스킬)은 그대로 보류.
+- 저장소: app-guide-plugin, code-guide-protocol(기록만).
+
 ## 2026-12-12
 - 확인 범위: Claude Code 2.1.341 → 2.1.346(anthropics/claude-code CHANGELOG.md, 2.1.345·2.1.346), Claude 앱 릴리스 노트 2026-12-10 ~ 2026-12-11(claude.com/changelog).
 - ai-chat-guide facts.md 아티팩트: 공유 방법 추가(처음엔 비공개, 링크 공유는 모든 요금제·Free는 문서·발표 자료·표만, 이메일 초대 베타는 Pro 이상, Pro·Max·Ultra 초대는 다른 이메일의 기존 계정으로 수락 가능, Team·Enterprise는 초대받은 주소로 로그인, 모바일 앱에서 공유 설정 변경 불가). 근거: support.claude.com/en/articles/9547008, claude.com/changelog/accept-artifact-invites-existing-account. appguide-tutor 0.4.7.
