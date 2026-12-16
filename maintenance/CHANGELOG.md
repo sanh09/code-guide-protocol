@@ -2,6 +2,14 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-16
+- 확인 범위: Claude Code 2.1.347 → 2.1.348(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-12-15(claude.com/changelog; 2026-12-14 항목도 다시 확인).
+- cc-basics facts.md·cc-basics-app facts.md 메모리: CLAUDE.md(내가 쓰는 지시·규칙)와 자동 메모리(Claude가 배운 점)의 차이, 반드시 지켜야 할 규칙은 CLAUDE.md에 넣기(v2.1.348부터 `MEMORY.md`를 꼭 따라야 할 지시로 취급하지 않음), 둘 다 강제 설정이 아닌 맥락이라는 점 추가. 근거: anthropics/claude-code CHANGELOG.md 2.1.348, code.claude.com/docs/en/memory. codeguide-basics 0.5.4.
+- Claude Code 2.1.348의 나머지는 건너뜀: `UserPromptSubmit` 훅 입력의 `attachments`(스킬이 훅 입력 필드를 다루지 않음), 전체 화면 `Shift+Left`·`Ctrl+]`, `/code-review` 기본 동작과 `--include-nits`·`--include-pre-existing`(스킬은 번들 스킬 이름만 다룸), `claude -p`에서 스킬의 `!` 셸 줄 처리, auto 모드·VS Code·웹·셀프 호스팅 러너 변경, 버그 수정.
+- 앱의 새 항목(Claude Code 음성 대화 베타, Max 프로필, `/buddy`, Salesforce GA, 데스크톱 SSH 세션 GA, MCP 이벤트 베타, Claude Design의 Claude 통합)은 스킬이 다루지 않거나 기존 설명과 충돌하지 않아 건너뜀.
+- 확인 필요(보류): 스킬 인자 `$N` 한 자리 제한·`$ARGUMENTS[10]`(2.1.347, skills 문서에 아직 없음). 지난번 보류 항목(accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md, MCP 서버 제공 스킬)은 그대로 보류.
+- 저장소: code-guide-protocol, guide-protocol.
+
 ## 2026-12-15
 - 확인 범위: Claude Code 2.1.346 → 2.1.347(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-12-12 ~ 2026-12-14(claude.com/changelog).
 - ai-chat-guide facts.md 프로젝트: 새 버전 프로젝트(베타, Pro·Max·Ultra 단계적 배포)에서 채팅 메뉴 → "Move to project"로 내 채팅을 프로젝트로 옮기는 방법 추가(옮긴 뒤 되돌리기·다른 프로젝트로 다시 옮기기 불가). 근거: claude.com/changelog/move-chats-into-projects, code.claude.com/docs/en/claude-projects. appguide-tutor 0.4.8.

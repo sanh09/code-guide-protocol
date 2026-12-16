@@ -128,6 +128,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## Release notes
 
+### 2026-12-16: CLAUDE.md versus auto memory in the Basics course (`codeguide-basics` 0.5.4)
+- The memory facts now explain the difference: CLAUDE.md holds the instructions and rules you write, while auto memory holds what Claude learns from your corrections. Rules that must always hold belong in CLAUDE.md, because auto memory's `MEMORY.md` is no longer treated as instructions to follow exactly (as of Claude Code 2.1.348).
+
 ### 2026-12-09: Installing a plugin straight from a git repository in the Advanced course (`codeguide-advanced` 0.4.8)
 - The plugins lesson facts now cover `/plugin install` with a git address (GitHub `owner/repo`, an `https://` clone URL or a `git@` address), which installs a plugin without adding its marketplace first (as of Claude Code 2.1.337). It skips the confirmation step, so the tutor reminds you to read the plugin's source first.
 
