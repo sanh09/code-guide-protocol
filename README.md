@@ -128,6 +128,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## Release notes
 
+### 2026-12-19: Skills from MCP servers in the Advanced course (`codeguide-advanced` 0.4.9)
+- The skills facts now cover skills that an MCP server provides alongside its tools (generally available as of Claude Code 2.1.353). They are named `<server>:<skill>` and run like `/docs:pdf`; the facts also give the required versions, which plans and sessions support them, which skill features they ignore, and how to block them or be asked each time with deny or ask rules such as `Skill(mcp__docs__*)`.
+
 ### 2026-12-16: CLAUDE.md versus auto memory in the Basics course (`codeguide-basics` 0.5.4)
 - The memory facts now explain the difference: CLAUDE.md holds the instructions and rules you write, while auto memory holds what Claude learns from your corrections. Rules that must always hold belong in CLAUDE.md, because auto memory's `MEMORY.md` is no longer treated as instructions to follow exactly (as of Claude Code 2.1.348).
 
