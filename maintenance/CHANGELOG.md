@@ -2,6 +2,14 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-19
+- 확인 범위: Claude Code 2.1.348 → 2.1.353(anthropics/claude-code CHANGELOG.md, 2.1.349·2.1.352·2.1.353; 2.1.350·2.1.351은 버그 수정만), Claude 앱 릴리스 노트 2026-12-16 ~ 2026-12-18(claude.com/changelog).
+- cc-advanced facts.md·cc-advanced-app facts.md 스킬 심화: MCP 서버가 주는 스킬(Skills over MCP, 2.1.353에서 정식 기능) 추가 — 이름 `<서버>:<스킬>`과 호출(`/docs:pdf`), 필요 버전(v2.1.331+, 커넥터 스킬 v2.1.347+), 요금제(Pro·Max·Ultra 켜짐, Team·Enterprise는 조직이 켬, 2027-01-21부터 기본 켜짐), `claude -p`·GitHub Actions·Agent SDK 미지원, 무시되는 필드·기능, deny·ask 규칙 `Skill(mcp__docs__*)`·`Skill(docs:pdf)`. 근거: anthropics/claude-code CHANGELOG.md 2.1.353, code.claude.com/docs/en/mcp(Use skills from MCP servers), code.claude.com/docs/en/skills(Skills from MCP servers). codeguide-advanced 0.4.9. 지난번부터 보류하던 'MCP 서버 제공 스킬' 항목을 이것으로 해결.
+- Claude Code의 나머지는 건너뜀: `ctrl+x d`·샌드박스 프롬프트 단축키, `earlier_results`, `/code-review --stack`, `pluginRedirects`, `disableAllHooks` 등 사용자 설정 우선순위 변경, `mcp_tool` 훅 `onFailure`, 동시 서브에이전트 기본 한도 64, MCP 이벤트 구독 베타, Claude Platform 내장 플러그인, git 읽기 명령 승인, 샌드박스·auto 모드·VS Code·웹·셀프 호스팅 러너 변경, 버그 수정(스킬이 다루지 않거나 기존 설명과 충돌하지 않음).
+- 앱의 새 항목(Sheets·Whiteboards·Motion GA, 음성·받아쓰기 언어 추가, quick write 받아쓰기 베타, 대화 통역 베타, 플러그인에 Claude 계정으로 로그인 베타, 브라우저 작업 저장 로그인·보안 입력 양식·인증 코드, auto 모드 2027-02-16 변경, 프로젝트 태그 GA, Smart Reports MCP, Rust SDK, OpenTelemetry 등)은 스킬이 다루지 않거나 관리자·개발자 기능이라 건너뜀.
+- 확인 필요(보류): 설정 파일에서 MCP 도구의 매개변수 하나에 deny·ask 규칙(`mcp__github__create_pull_request(repo:acme*)`)을 쓰는 기능(2.1.352) — permissions 문서는 아직 '설정 파일은 괄호가 있는 `mcp__` 규칙을 건너뛰고 `--disallowedTools`로만 매개변수를 맞춘다'고 설명해 changelog와 어긋남. Gmail·Google Calendar·Google Drive에 Google 계정 여러 개 연결(베타, Free·Pro·Max, 2026-12-16 claude.com/changelog) — Google Workspace 커넥터 도움말(support.claude.com/en/articles/10166901)은 아직 '연결한 계정 하나'로만 설명해 반영 보류. 스킬 인자 `$N` 한 자리 제한(2.1.347). 지난번 보류 항목(accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md)은 그대로 보류.
+- 저장소: code-guide-protocol, guide-protocol.
+
 ## 2026-12-16
 - 확인 범위: Claude Code 2.1.347 → 2.1.348(anthropics/claude-code CHANGELOG.md), Claude 앱 릴리스 노트 2026-12-15(claude.com/changelog; 2026-12-14 항목도 다시 확인).
 - cc-basics facts.md·cc-basics-app facts.md 메모리: CLAUDE.md(내가 쓰는 지시·규칙)와 자동 메모리(Claude가 배운 점)의 차이, 반드시 지켜야 할 규칙은 CLAUDE.md에 넣기(v2.1.348부터 `MEMORY.md`를 꼭 따라야 할 지시로 취급하지 않음), 둘 다 강제 설정이 아닌 맥락이라는 점 추가. 근거: anthropics/claude-code CHANGELOG.md 2.1.348, code.claude.com/docs/en/memory. codeguide-basics 0.5.4.
