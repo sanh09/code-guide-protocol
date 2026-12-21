@@ -9,6 +9,11 @@
 - 확인 필요(보류): 지난번 보류 항목(설정 파일의 MCP 매개변수 deny·ask 규칙, Google 계정 여러 개 연결, 스킬 인자 `$N` 한 자리 제한, accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md)은 그대로 보류.
 - 저장소: app-guide-plugin, code-guide-protocol(기록만).
 
+## 2026-12-21 (디렉터리 정책 대응 2, 수동)
+- codeguide-advanced 0.4.10이 "Files outside the allowed list"로 거절됨. 포털 검증 결과 대상은 `skills/cc-advanced/references/facts.md`(Claude Code can load it as settings, a command, or an agent). 2026-12-19에 MCP 서버 제공 스킬 항목을 더한 뒤 다시 걸림.
+- 스킬 심화 절을 `facts-skills.md`로 옮기고 SKILL.md·curriculum.md·플러그인 README·MAINTENANCE.md 참조를 고침. 내용은 그대로. codeguide-advanced 0.4.11.
+- 저장소: code-guide-protocol.
+
 ## 2026-12-21 (디렉터리 정책 대응, 수동)
 - 디렉터리 자동 검토가 codeguide-basics·intermediate·advanced를 'Needs a person's approval'로 거절(2026-12-10 이후 버전). 예시 사유: 다른 플러그인 설치 권유, 사용자 컴퓨터에 오래 남는 변경.
 - 세 플러그인에서 학습 기록 파일(`~/.claude/cc-tutor-progress.md`) 읽기·쓰기, 설정 파일 대신 고치기, 다음 과정 설치 명령, 플러그인 README의 설치 절을 뺌. gating.md·curriculum.md를 앱 버전과 같은 절차로 맞춤. codeguide-basics 0.5.5, codeguide-intermediate 0.4.5, codeguide-advanced 0.4.10.

@@ -1,6 +1,6 @@
 # Claude Code 고급 사실 정리 2: 플러그인·자동화·병렬 작업 (공식 문서 확인본)
 
-마지막 확인: 2026-12-09 · 첫 부분(확장 기능 선택, MCP, 서브에이전트, 훅, 스킬)은 `facts.md`에 있다.
+마지막 확인: 2026-12-09 · 확장 기능 선택·MCP·서브에이전트·훅은 `facts.md`, 스킬 심화는 `facts-skills.md`에 있다.
 
 ## 플러그인과 마켓플레이스
 출처: https://code.claude.com/docs/en/plugin-marketplaces.md
