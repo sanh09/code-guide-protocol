@@ -2,6 +2,11 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-21 (디렉터리 정책 대응, 수동)
+- 디렉터리 자동 검토가 codeguide-basics·intermediate·advanced를 'Needs a person's approval'로 거절(2026-12-10 이후 버전). 예시 사유: 다른 플러그인 설치 권유, 사용자 컴퓨터에 오래 남는 변경.
+- 세 플러그인에서 학습 기록 파일(`~/.claude/cc-tutor-progress.md`) 읽기·쓰기, 설정 파일 대신 고치기, 다음 과정 설치 명령, 플러그인 README의 설치 절을 뺌. gating.md·curriculum.md를 앱 버전과 같은 절차로 맞춤. codeguide-basics 0.5.5, codeguide-intermediate 0.4.5, codeguide-advanced 0.4.10.
+- 저장소: code-guide-protocol.
+
 ## 2026-12-19
 - 확인 범위: Claude Code 2.1.348 → 2.1.353(anthropics/claude-code CHANGELOG.md, 2.1.349·2.1.352·2.1.353; 2.1.350·2.1.351은 버그 수정만), Claude 앱 릴리스 노트 2026-12-16 ~ 2026-12-18(claude.com/changelog).
 - cc-advanced facts.md·cc-advanced-app facts.md 스킬 심화: MCP 서버가 주는 스킬(Skills over MCP, 2.1.353에서 정식 기능) 추가 — 이름 `<서버>:<스킬>`과 호출(`/docs:pdf`), 필요 버전(v2.1.331+, 커넥터 스킬 v2.1.347+), 요금제(Pro·Max·Ultra 켜짐, Team·Enterprise는 조직이 켬, 2027-01-21부터 기본 켜짐), `claude -p`·GitHub Actions·Agent SDK 미지원, 무시되는 필드·기능, deny·ask 규칙 `Skill(mcp__docs__*)`·`Skill(docs:pdf)`. 근거: anthropics/claude-code CHANGELOG.md 2.1.353, code.claude.com/docs/en/mcp(Use skills from MCP servers), code.claude.com/docs/en/skills(Skills from MCP servers). codeguide-advanced 0.4.9. 지난번부터 보류하던 'MCP 서버 제공 스킬' 항목을 이것으로 해결.

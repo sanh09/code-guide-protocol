@@ -14,9 +14,9 @@ Tutor skills that teach Claude Code **one step at a time**. Each course is made 
 
 ## Level checks (Intermediate and Advanced)
 
-- **Intermediate**: asks about your development experience first. With experience, you start right away. Without it, the tutor checks that you finished Basics and sends you to Basics if you haven't. If you finished it but there is no record, a check quiz (4 of 5 correct) confirms it.
+- **Intermediate**: asks about your development experience first. With experience, you start right away. Without it, the tutor checks that you finished Basics and sends you to Basics if you haven't. If you say you finished it, a check quiz (4 of 5 correct) confirms it.
 - **Advanced**: checks that you finished Intermediate. With development experience, passing the Intermediate check quiz is also enough. Without it, finish Basics and then Intermediate first.
-- With your consent, progress is saved to `~/.claude/cc-tutor-progress.md`, shared by the three courses.
+- Progress isn't saved to a file. A new conversation starts with these questions again.
 
 Commands, paths, and settings are checked against the official docs (https://code.claude.com/docs) and kept in each skill's `references/facts.md` (as of 2026-11).
 
@@ -68,7 +68,7 @@ curl -fsSL https://raw.githubusercontent.com/sanh09/code-guide-protocol/main/ins
 | `basics` `intermediate` `advanced` | Courses to install (one or more) |
 | `all` | All three courses (default) |
 | `--project` | Install into `.claude/skills/` of the current folder instead of `~/.claude/skills/` |
-| `--uninstall` | Delete the installed skill folders (your progress record stays) |
+| `--uninstall` | Delete the installed skill folders (a progress file from earlier versions stays) |
 
 - Update: run the same command again to overwrite with the latest version.
 - After installing, restart Claude Code and call `/cc-basics`, `/cc-intermediate`, or `/cc-advanced`, or just ask in your own words.
@@ -93,7 +93,7 @@ To call a skill directly, type `/codeguide-basics:cc-basics`, `/codeguide-interm
 ## What the plugins do on your machine
 
 - They only add skills (instructions and reference files). There are no hooks, MCP servers, or scripts, and nothing is sent over the network.
-- The only file they write is the progress record `~/.claude/cc-tutor-progress.md`, and only after you agree. You can delete it at any time.
+- They don't write any file or change your settings. Earlier versions could save a progress file (`~/.claude/cc-tutor-progress.md`) with your consent; you can delete it if it is there.
 - Hands-on exercises are things you run yourself in your own project, such as creating a `CLAUDE.md` file.
 
 ## Structure
@@ -127,6 +127,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 ```
 
 ## Release notes
+
+### 2026-12-21: No progress file and no install steps inside the plugins (`codeguide-basics` 0.5.5, `codeguide-intermediate` 0.4.5, `codeguide-advanced` 0.4.10)
+- The Anthropic directory's automatic review now refuses plugins that make lasting changes on the learner's computer or tell the user to install another plugin. The tutors no longer write `~/.claude/cc-tutor-progress.md` or offer to edit your settings file. Intermediate and Advanced confirm earlier courses with questions and the short check quiz instead, as the Claude app versions already do. When a course ends, the tutor names the next course and how to start it, without install commands. Install steps now live only in this README.
 
 ### 2026-12-19: Skills from MCP servers in the Advanced course (`codeguide-advanced` 0.4.9)
 - The skills facts now cover skills that an MCP server provides alongside its tools (generally available as of Claude Code 2.1.353). They are named `<server>:<skill>` and run like `/docs:pdf`; the facts also give the required versions, which plans and sessions support them, which skill features they ignore, and how to block them or be asked each time with deny or ask rules such as `Skill(mcp__docs__*)`.

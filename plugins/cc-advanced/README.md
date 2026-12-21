@@ -28,25 +28,14 @@ Start a conversation and say what you want to learn, for example:
 
 Menu paths, commands, and settings are checked against the official documentation and kept in `skills/cc-advanced/references/facts.md` and `facts-plugins.md`. Quiz answers are kept in a separate file and read only when grading, so they are not shown before you answer.
 
-## Install
-
-In Claude Code:
-
-```
-/plugin marketplace add sanh09/code-guide-protocol
-/plugin install codeguide-advanced@sanh09-skills
-```
-
-The plugin contains one skill, `cc-advanced`. Then restart Claude Code and say what you want to learn, or type `/codeguide-advanced:cc-advanced`.
-
 ## What it does on your machine
 
 - It adds one skill: instructions and reference files. It has no hooks, MCP servers, or scripts, and it sends nothing over the network.
-- With your consent, it writes your progress to `~/.claude/cc-tutor-progress.md`, a small text file shared by the three courses. You can delete it at any time. If you say no, nothing is saved.
+- It doesn't save your progress or change your settings. In a new conversation, the tutor asks where you want to start.
 - Exercises are steps you try yourself in a project you choose, such as creating a `CLAUDE.md` file. A practice folder is a good place to start.
 
 ## Source and license
 
-Source, release notes, and other courses: https://github.com/sanh09/code-guide-protocol
+Source, setup steps, release notes, and other courses: https://github.com/sanh09/code-guide-protocol
 
 License: code (scripts and JSON files) under MIT, see [LICENSE](LICENSE); content (skill text, lessons, quizzes) under CC BY 4.0, see [LICENSE-CC-BY-4.0.txt](LICENSE-CC-BY-4.0.txt). Details and how to give credit: [NOTICE.txt](NOTICE.txt).
