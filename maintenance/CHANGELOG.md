@@ -2,6 +2,13 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-21
+- 확인 범위: Claude Code 2.1.353(anthropics/claude-code CHANGELOG.md, 저장소 최신 커밋 2026-12-19; 2.1.353 이후 새 버전 없음), Claude 앱 릴리스 노트 2026-12-18 ~ 2026-12-19(support.claude.com 릴리스 노트 → claude.com/changelog로 이동).
+- ai-chat-guide facts.md 커넥터: 커넥터로 파일 보내기·가져오기(2026-12-18 정식 기능) 추가 — 디렉터리 커넥터 중 파일 기능을 넣은 앱만(사용자 지정 커넥터 제외), 앱마다 첫 파일은 확인, Pro·Max·Ultra 사용 가능, Free는 채팅에서만·배포 중, Team·Enterprise는 소유자가 조직 설정 > 커넥터 > 파일 전송에서 켬, 시크릿 채팅·새 버전 프로젝트(베타) 미지원, 폴더 불가. 근거: support.claude.com/en/articles/18534325, claude.com/changelog/files-now-work-with-connectors. appguide-tutor 0.4.10.
+- 앱의 나머지 새 항목(주간 모음 2026-12-14~18: Claude Code 전체 화면 키보드 선택·링크 열기, VS Code 이전 메시지 복원, LLM 게이트웨이 회사 로그인; Personal Finance 개인정보 모드 베타; Messages API MCP 커넥터 이미지 베타)은 스킬이 다루지 않거나 개발자·관리자 기능이라 건너뜀.
+- 확인 필요(보류): 지난번 보류 항목(설정 파일의 MCP 매개변수 deny·ask 규칙, Google 계정 여러 개 연결, 스킬 인자 `$N` 한 자리 제한, accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md)은 그대로 보류.
+- 저장소: app-guide-plugin, code-guide-protocol(기록만).
+
 ## 2026-12-21 (디렉터리 정책 대응, 수동)
 - 디렉터리 자동 검토가 codeguide-basics·intermediate·advanced를 'Needs a person's approval'로 거절(2026-12-10 이후 버전). 예시 사유: 다른 플러그인 설치 권유, 사용자 컴퓨터에 오래 남는 변경.
 - 세 플러그인에서 학습 기록 파일(`~/.claude/cc-tutor-progress.md`) 읽기·쓰기, 설정 파일 대신 고치기, 다음 과정 설치 명령, 플러그인 README의 설치 절을 뺌. gating.md·curriculum.md를 앱 버전과 같은 절차로 맞춤. codeguide-basics 0.5.5, codeguide-intermediate 0.4.5, codeguide-advanced 0.4.10.
