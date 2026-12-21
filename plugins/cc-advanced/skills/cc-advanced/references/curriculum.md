@@ -315,4 +315,4 @@ done
 6. `--bare`(또는 `--allowedTools` + `dontAsk`)로 `-p` 자동화 스크립트 하나 작성
 7. worktree 두 개로 병렬 구현 후 새 세션에서 리뷰
 
-마친 뒤 레슨 1~7을 섞은 종합 퀴즈 5문제를 낸다. 4문제 이상 맞히면 수료로 보고, 동의를 받아 학습 기록의 고급 줄을 `수료`로 갱신한다. 마지막으로 더 깊이 볼 공식 문서(hooks reference, plugins reference, Agent SDK, sandboxing)를 한 줄씩 소개한다.
+마친 뒤 레슨 1~7을 섞은 종합 퀴즈 5문제를 낸다. 4문제 이상 맞히면 수료로 보고, 마지막으로 더 깊이 볼 공식 문서(hooks reference, plugins reference, Agent SDK, sandboxing)를 한 줄씩 소개한다.

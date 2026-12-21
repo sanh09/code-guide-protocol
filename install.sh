@@ -86,7 +86,7 @@ if [ "$action" = "uninstall" ]; then
       say "삭제함(예전 이름): $dest/$name-ko"
     fi
   done
-  say "학습 기록(~/.claude/cc-tutor-progress.md)은 남겨 두었어요. 필요 없으면 직접 지우세요."
+  say "예전 버전이 남긴 학습 기록(~/.claude/cc-tutor-progress.md)이 있다면 그대로 두었어요. 필요 없으면 직접 지우세요."
   exit 0
 fi
 
