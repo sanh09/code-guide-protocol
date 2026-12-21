@@ -129,6 +129,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## 업데이트 내역
 
+### 2026-12-21: 고급 과정 사실 정리를 세 파일로 나눔 (`codeguide-advanced` 0.4.11)
+- MCP 서버가 주는 스킬 내용을 넣은 뒤 디렉터리 검사가 고급 `facts.md`를 다시 Claude Code 설정 파일로 판단했습니다. 스킬 심화 절을 `facts-skills.md`로 옮겼습니다. 내용은 그대로입니다.
+
 ### 2026-12-21: 학습 기록 파일과 플러그인 안의 설치 안내 제거 (`codeguide-basics` 0.5.5, `codeguide-intermediate` 0.4.5, `codeguide-advanced` 0.4.10)
 - Anthropic 디렉터리의 자동 검토가 학습자 컴퓨터에 오래 남는 변경을 하거나 다른 플러그인 설치를 권하는 플러그인을 거절하게 되었습니다. 그래서 튜터가 `~/.claude/cc-tutor-progress.md`를 쓰거나 설정 파일을 대신 고치지 않습니다. 중급·고급은 Claude 앱 버전처럼 질문과 짧은 확인 퀴즈로 앞 과정을 확인합니다. 과정을 마치면 다음 과정과 시작 방법만 알려 주고 설치 명령은 안내하지 않습니다. 설치 안내는 이 README에만 둡니다.
 

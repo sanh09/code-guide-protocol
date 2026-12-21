@@ -128,6 +128,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## Release notes
 
+### 2026-12-21: Advanced facts split into three files (`codeguide-advanced` 0.4.11)
+- The directory check again read the Advanced `facts.md` as a file Claude Code could load as settings after the skills-from-MCP-servers facts were added. The skills section now lives in its own file, `facts-skills.md`. The content is unchanged.
+
 ### 2026-12-21: No progress file and no install steps inside the plugins (`codeguide-basics` 0.5.5, `codeguide-intermediate` 0.4.5, `codeguide-advanced` 0.4.10)
 - The Anthropic directory's automatic review now refuses plugins that make lasting changes on the learner's computer or tell the user to install another plugin. The tutors no longer write `~/.claude/cc-tutor-progress.md` or offer to edit your settings file. Intermediate and Advanced confirm earlier courses with questions and the short check quiz instead, as the Claude app versions already do. When a course ends, the tutor names the next course and how to start it, without install commands. Install steps now live only in this README.
 

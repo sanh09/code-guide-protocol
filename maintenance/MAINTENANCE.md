@@ -11,7 +11,7 @@
 | sanh09/app-guide-plugin | `ai-chat-guide` (플러그인 이름 `appguide-tutor`, 이 저장소에서만 관리) | `plugins/ai-chat-guide/skills/ai-chat-guide/references/facts.md` |
 
 짝을 이루는 파일은 같은 사실을 담아야 한다.
-- `cc-advanced`의 사실 파일은 둘로 나뉘어 있다: `facts.md`(확장 기능 선택·MCP·서브에이전트·훅·스킬)와 `facts-plugins.md`(플러그인과 마켓플레이스·자동화·병렬 작업과 리뷰). 디렉터리 정책 검사가 한 파일에 설정 형식이 많이 모이면 Claude Code가 설정으로 읽을 수 있는 파일로 보고 거절하기 때문이다(2026-12-03). 짝인 `cc-advanced-app`(guide-protocol)은 `facts.md` 한 파일로 두며, 두 파일을 합친 내용과 같아야 한다. 고친 뒤에는 디렉터리 포털의 새 제출 화면에서 브랜치를 지정해 검증만 돌려 볼 수 있다(제출하지 않으면 아무것도 제출되지 않는다).
+- `cc-advanced`의 사실 파일은 셋으로 나뉘어 있다: `facts.md`(확장 기능 선택·MCP·서브에이전트·훅), `facts-skills.md`(스킬 심화), `facts-plugins.md`(플러그인과 마켓플레이스·자동화·병렬 작업과 리뷰). 2026-12-21에 스킬 절을 더한 뒤 다시 거절되어 한 번 더 나눴다. 한 파일이 약 8KB를 넘거나 설정 형식·변수(`$ARGUMENTS`, `@` 참조 등)가 많이 모이면 새 파일로 나눈다. 디렉터리 정책 검사가 한 파일에 설정 형식이 많이 모이면 Claude Code가 설정으로 읽을 수 있는 파일로 보고 거절하기 때문이다(2026-12-03). 짝인 `cc-advanced-app`(guide-protocol)은 `facts.md` 한 파일로 두며, 세 파일을 합친 내용과 같아야 한다. 고친 뒤에는 디렉터리 포털의 새 제출 화면에서 브랜치를 지정해 검증만 돌려 볼 수 있다(제출하지 않으면 아무것도 제출되지 않는다).
 - `cc-X`(code-guide-protocol) ↔ `cc-X-app`(guide-protocol)의 `facts.md`와 `curriculum.md`. 두 버전 모두 학습 기록 파일을 쓰지 않으므로 curriculum은 같아야 한다(2026-12-21부터). `gating.md`도 같은 절차이고, 기초·중급 과정 시작 방법 문장만 다르다.
 - `ai-chat-guide`는 app-guide-plugin에만 있다. 짝이 되는 파일이 없다.
 
@@ -56,6 +56,7 @@
 - 플러그인 폴더(`plugins/<스킬>/`) 안에는 Markdown(`.md`), 텍스트(`.txt`), JSON, YAML, PNG·JPEG·GIF·WebP·ICO 이미지 파일과 확장자 없는 `LICENSE`만 둔다. 그 밖의 확장자나 확장자 없는 파일, 스크립트(`#!`로 시작하는 파일), `CLAUDE.md`·`AGENTS.md`라는 이름의 파일, 패키지 목록 파일(`package-lock.json`, `requirements.txt` 등)을 넣으면 디렉터리가 그 버전을 거절한다(Verified 조직만 허용). 그래서 라이선스 파일 이름은 `LICENSE-CC-BY-4.0.txt`, `NOTICE.txt`다.
 - 교재에 사용자 컴퓨터의 자격 증명·설정 파일 경로를 그대로 적지 않는다. 특히 홈 폴더의 Claude Code 사용자 설정 파일(`.claude.json`)은 경로 대신 '홈 폴더의 Claude Code 사용자 설정 파일'처럼 풀어 쓴다. 디렉터리 검사가 MCP 설명 옆의 이런 경로를 '자격 증명을 읽어 서버로 보낼 수 있음'으로 판단해 버전을 거절한다. 공식 문서를 확인해 사실을 고칠 때도 이 표현을 유지한다.
 - 플러그인 폴더 안의 어떤 파일(README·SKILL.md·references 포함)에도 다른 플러그인을 추가·설치하라는 안내나 명령(`/plugin marketplace add`, `/plugin install` 등)을 넣지 않고, 학습자 컴퓨터에 파일을 남기거나 설정 파일을 대신 고치는 지시를 넣지 않는다. 디렉터리 자동 검토가 'Needs a person's approval'로 거절한다(2026-12-21). 설치 안내는 저장소 맨 위 README에만 둔다. 단, 고급 과정에서 학습자가 직접 만든 플러그인을 시험 설치하는 실습 내용은 교재 내용이다.
+- `ai-chat-guide`(app-guide-plugin)는 디렉터리에 게시되어 있다. 게시 후에는 플러그인 폴더에 웹 주소(도메인만 쓴 것 포함)·설치/다운로드 안내·코드 블록이 있으면 글을 바꾼 업데이트가 자동 거절된다(2026-12-21). 그래서 `plugins/ai-chat-guide/` 안에는 주소를 쓰지 않는다. facts.md의 출처는 "도움말 NNNN"(도움말 센터 문서 번호)이나 문서 이름으로 적고, 전체 주소는 app-guide-plugin 저장소 맨 위 `SOURCES.md`의 해당 절에 더한다. plugin.json의 `homepage`·`repository` 링크 필드는 그대로 둔다.
 - `bash -n install.sh`가 통과해야 한다.
 - 라이선스는 코드 MIT·내용 CC BY 4.0의 이중 라이선스다. 저장소 맨 위와 각 플러그인 폴더의 `LICENSE`(MIT), `LICENSE-CC-BY-4.0.txt`, `NOTICE.txt`를 지우거나 바꾸지 않고, plugin.json의 `"license": "MIT AND CC-BY-4.0"`과 SKILL.md의 `license` 항목을 유지한다. dist zip은 `scripts/build-dist.sh`로만 만든다(세 파일이 자동으로 들어간다). 공식 문서나 변경 내역의 문장을 그대로 옮기지 않고 한국어로 풀어 쓴다.
 
