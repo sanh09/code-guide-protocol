@@ -2,6 +2,14 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-22
+- 확인 범위: Claude Code 2.1.353 → 2.1.354(anthropics/claude-code CHANGELOG.md 클론). Claude 앱 릴리스 노트는 읽지 못함(support.claude.com 릴리스 노트가 claude.com/changelog로 이동하고, 이 실행에서는 그 주소를 가져올 수 없었음) — 앱 쪽은 2026-12-19까지 그대로 두고 다음 실행에서 다시 확인.
+- cc-basics facts.md·cc-basics-app facts.md 단축키: `Shift+↑`/`Shift+↓`(또는 `Ctrl+X` 다음 `=`/`-`)로 지금 세션의 노력 수준 바꾸기 추가. 근거: CHANGELOG 2.1.354, code.claude.com/docs/en/interactive-mode(General controls).
+- cc-basics facts.md·cc-basics-app facts.md 자동 메모리: 세션 시작 때 `MEMORY.md`는 앞 200줄 또는 25KB까지만 읽힘, 2.1.354부터 넘으면 시작 경고와 `/status` 표시. 근거: CHANGELOG 2.1.354, code.claude.com/docs/en/memory(Auto memory). codeguide-basics 0.5.6.
+- Claude Code의 나머지는 건너뜀: Opus 5.6·Sonnet 5.6 추가와 기본 모델·노력 기본값 변경(스킬이 특정 기본 모델을 가르치지 않음), 커넥터로 파일 보내기·받기, `sandbox.filesystem.ask`, `/goal` 8,000자, `mcp_tool` 훅 재시도, @-멘션의 프로젝트 밖 심볼릭 링크, `/rewind` 권한 모드 유지, 클라우드 제공자·셀프 호스팅 러너·VS Code·Windows 변경, 버그 수정.
+- 확인 필요(보류): Claude 앱 릴리스 노트 2026-12-19 이후 항목 전체. 지난번 보류 항목(설정 파일의 MCP 매개변수 deny·ask 규칙, Google 계정 여러 개 연결, 스킬 인자 `$N` 한 자리 제한, accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md)은 그대로 보류.
+- 저장소: code-guide-protocol, guide-protocol.
+
 ## 2026-12-21
 - 확인 범위: Claude Code 2.1.353(anthropics/claude-code CHANGELOG.md, 저장소 최신 커밋 2026-12-19; 2.1.353 이후 새 버전 없음), Claude 앱 릴리스 노트 2026-12-18 ~ 2026-12-19(support.claude.com 릴리스 노트 → claude.com/changelog로 이동).
 - ai-chat-guide facts.md 커넥터: 커넥터로 파일 보내기·가져오기(2026-12-18 정식 기능) 추가 — 디렉터리 커넥터 중 파일 기능을 넣은 앱만(사용자 지정 커넥터 제외), 앱마다 첫 파일은 확인, Pro·Max·Ultra 사용 가능, Free는 채팅에서만·배포 중, Team·Enterprise는 소유자가 조직 설정 > 커넥터 > 파일 전송에서 켬, 시크릿 채팅·새 버전 프로젝트(베타) 미지원, 폴더 불가. 근거: support.claude.com/en/articles/18534325, claude.com/changelog/files-now-work-with-connectors. appguide-tutor 0.4.10.

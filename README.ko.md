@@ -129,6 +129,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## 업데이트 내역
 
+### 2026-12-22: 기초 과정의 노력 단축키와 자동 메모리 읽기 한도 (`codeguide-basics` 0.5.6)
+- 단축키 표에 지금 세션의 노력(effort) 수준을 바꾸는 `Shift+↑` / `Shift+↓`(또는 `Ctrl+X` 다음 `=` / `-`)를 넣고, 메모리 사실 정리에 자동 메모리의 `MEMORY.md`는 세션 시작 때 앞 200줄 또는 25KB까지만 읽히며 이를 넘으면 시작 경고와 `/status` 표시가 나온다는 점을 넣었습니다(Claude Code 2.1.354).
+
 ### 2026-12-21: 고급 과정 사실 정리를 세 파일로 나눔 (`codeguide-advanced` 0.4.11)
 - MCP 서버가 주는 스킬 내용을 넣은 뒤 디렉터리 검사가 고급 `facts.md`를 다시 Claude Code 설정 파일로 판단했습니다. 스킬 심화 절을 `facts-skills.md`로 옮겼습니다. 내용은 그대로입니다.
 

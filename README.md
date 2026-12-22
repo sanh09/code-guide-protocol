@@ -128,6 +128,9 @@ claude plugin eval . --allow-tools Write,Edit,Bash
 
 ## Release notes
 
+### 2026-12-22: Effort shortcut and auto memory load limit in the Basics course (`codeguide-basics` 0.5.6)
+- The Basics shortcut table now lists `Shift+Up` / `Shift+Down` (or `Ctrl+X` then `=` / `-`) for changing the effort level in the current session, and the memory facts now say that only the first 200 lines or 25KB of auto memory's `MEMORY.md` load at session start, with a start-up warning and a `/status` line when it is over that limit (Claude Code 2.1.354).
+
 ### 2026-12-21: Advanced facts split into three files (`codeguide-advanced` 0.4.11)
 - The directory check again read the Advanced `facts.md` as a file Claude Code could load as settings after the skills-from-MCP-servers facts were added. The skills section now lives in its own file, `facts-skills.md`. The content is unchanged.
 
