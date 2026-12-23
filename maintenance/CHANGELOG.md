@@ -2,6 +2,13 @@
 
 최신 항목이 위에 옵니다. 각 항목: 날짜 · 확인한 버전 · 바꾼 내용 · 바꾼 저장소.
 
+## 2026-12-23
+- 확인 범위: Claude Code 2.1.354 → 2.1.356(anthropics/claude-code CHANGELOG.md 클론, npm 최신 2.1.356; 2.1.355·2.1.356은 버그 수정만). Claude 앱 변경 내역 2026-12-19 ~ 2026-12-22(support.claude.com 릴리스 노트 → claude.com/changelog).
+- ai-chat-guide facts.md 프로젝트: 새 버전의 프로젝트(베타, Pro·Max·Ultra)에서 다른 프로젝트에 메시지 보내기 추가 — 처음 보낼 때 한 번 허용·항상 허용·거부, 답은 보낸 대화에 표시, 프로젝트 설정 > 일반에서 끄기. 근거: claude.com/changelog/projects-can-message-each-other, code.claude.com/docs/en/claude-projects(Message another project). appguide-tutor 0.4.15.
+- 앱의 나머지 새 항목은 건너뜀: Opus 5.6·Sonnet 5.6 출시와 API 쪽 변경(구조화 출력, 생각 요약 스트리밍, Sonnet 5.6 생각 항상 켜짐 — facts에 이미 "일부 최신 모델은 생각이 항상 켜져 있다"), 시간 추정 개선, Opus 5.6 데이터 보존(기업), Claude Duet 모델·노력 선택, Claude 3D Builds 베타, Admin API의 Academy 등록 정보, Claude Code 실험적 advisor 2027-01-05부터 꺼짐(스킬이 다루지 않음).
+- 확인 필요(보류): 지난번 보류 항목(설정 파일의 MCP 매개변수 deny·ask 규칙, Google 계정 여러 개 연결, 스킬 인자 `$N` 한 자리 제한, accept edits 모드의 `mv`, 세션 안 `/plugin install` 바로 설치, `Interrupt` 훅, `/code-review` REVIEW.md)은 그대로 보류.
+- 저장소: app-guide-plugin, code-guide-protocol(기록만).
+
 ## 2026-12-22
 - 확인 범위: Claude Code 2.1.353 → 2.1.354(anthropics/claude-code CHANGELOG.md 클론). Claude 앱 릴리스 노트는 읽지 못함(support.claude.com 릴리스 노트가 claude.com/changelog로 이동하고, 이 실행에서는 그 주소를 가져올 수 없었음) — 앱 쪽은 2026-12-19까지 그대로 두고 다음 실행에서 다시 확인.
 - cc-basics facts.md·cc-basics-app facts.md 단축키: `Shift+↑`/`Shift+↓`(또는 `Ctrl+X` 다음 `=`/`-`)로 지금 세션의 노력 수준 바꾸기 추가. 근거: CHANGELOG 2.1.354, code.claude.com/docs/en/interactive-mode(General controls).
